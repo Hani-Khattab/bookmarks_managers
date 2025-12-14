@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmarks</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body>
+
+<section class="bookmark py-5">
+    <form class="bookmarkforms d-flex flex-column justify-content-center m-auto w-50">
+
+        <!-- ✅ Form Title -->
+        <div class="text-center py-3">
+            <h2 class="formTitle text-muted">BookMark Manager</h2>
+        </div>
+
+        <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="siteName" placeholder="Enter Site Name">
+            <label for="siteName">Site Name</label>
+            <span class="nameError text-danger"></span>
+        </div>
+
+        <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="siteUrl" placeholder="Enter URL">
+            <label for="siteUrl">Site URL</label>
+            <span class="UrlError text-danger"></span>
+        </div>
+
+        <div class="form-floating mb-3">
+            <input type="email" class="form-control" id="userEmail" placeholder="Enter Your Email">
+            <label for="userEmail">User Email</label>
+            <span class="emailError text-danger"></span>
+        </div>
+
+        <div class="form-floating mb-3">
+            <input type="password" class="form-control" id="userPassword" placeholder="Enter Your Password">
+            <label for="userPassword">User Password</label>
+            <span class="passwordError text-danger"></span>
+        </div>
+
+        <div class="mb-3 text-center">
+            <button class="btn btn-primary submitBtn" type="submit">Save</button>
+        </div>
+    </form>
+
+</section>
+
+<div class="serchInput w-50 m-auto mb-3">
+    <input type="text" class="form-control searchInput" placeholder="Search here">
+</div>
+
+<div class="deleteAll text-center mb-4">
+    <button class="btn btn-danger deleteAll">Delete All</button>
+</div>
+
+<section class="tables">
+    <table class="table  text-center">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Site Name</th>
+                <th>Site URL</th>
+                <th colspan="2">Actions</th>
+            </tr>
+        </thead>
+        <tbody class="SitesData"></tbody>
+    </table>
+</section>
+
+<script src="./assets/js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

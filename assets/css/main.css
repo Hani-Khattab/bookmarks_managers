@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #009471;
+}
+    
+
+.btn{
+    cursor: pointer;
+    
+}
+.btn:hover{
+    transition: all .2s;
+}
+
+.deleteAll{
+    margin: 10px;
+}
+
+
